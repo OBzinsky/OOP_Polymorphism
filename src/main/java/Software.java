@@ -14,4 +14,10 @@ public class Software extends Product {
     public String toString() {
         return super.toString() + " | Product: " + getName();
     }
+
+    @Override
+    public double calculatePrice() {
+        return getPrice() * 0.80;
+    }
+
 }
